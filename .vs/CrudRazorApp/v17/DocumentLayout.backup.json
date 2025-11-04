@@ -1,0 +1,317 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MEOW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\indexmedicos\\medicos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\indexmedicos\\medicos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\indexestudios\\estudios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\indexestudios\\estudios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\nosotros\\quienessomos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\nosotros\\quienessomos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\productos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\productos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\terminos\\condiciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\terminos\\condiciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\indexconsultorios\\consultorios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\indexconsultorios\\consultorios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\leyproteccion\\datospersonales.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\leyproteccion\\datospersonales.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\avisocookies\\avisodecookies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\avisocookies\\avisodecookies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\politicaprivacidad\\politicadeprivacidad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\politicaprivacidad\\politicadeprivacidad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|c:\\meow\\crudrazorapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24A4CB23-9D64-497B-A573-23C4DC188854}|CrudRazorApp\\CrudRazorApp.csproj|solutionrelative:crudrazorapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Condiciones.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\Terminos\\Condiciones.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\Terminos\\Condiciones.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\Terminos\\Condiciones.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\Terminos\\Condiciones.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T22:04:12.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\Index.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T21:47:40.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\Productos\\Create.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\Productos\\Create.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\Productos\\Create.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\Productos\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T06:23:33.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Consultorios.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\IndexConsultorios\\Consultorios.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\IndexConsultorios\\Consultorios.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\IndexConsultorios\\Consultorios.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\IndexConsultorios\\Consultorios.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T21:51:46.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Estudios.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\IndexEstudios\\Estudios.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\IndexEstudios\\Estudios.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\IndexEstudios\\Estudios.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\IndexEstudios\\Estudios.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T22:23:23.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAABcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T05:39:41.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuienesSomos.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\Nosotros\\QuienesSomos.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\Nosotros\\QuienesSomos.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\Nosotros\\QuienesSomos.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\Nosotros\\QuienesSomos.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T21:31:04.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Medicos.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\IndexMedicos\\Medicos.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\IndexMedicos\\Medicos.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\IndexMedicos\\Medicos.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\IndexMedicos\\Medicos.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T22:17:04.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T21:47:33.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Models\\Producto.cs",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Models\\Producto.cs",
+              "RelativeToolTip": "CrudRazorApp\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T05:44:35.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudRazorApp\\appsettings.json",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\appsettings.json",
+              "RelativeToolTip": "CrudRazorApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-13T22:15:27.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T21:47:35.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T21:47:37.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DatosPersonales.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\LeyProteccion\\DatosPersonales.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\LeyProteccion\\DatosPersonales.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\LeyProteccion\\DatosPersonales.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\LeyProteccion\\DatosPersonales.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T22:07:35.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AvisoDeCookies.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\AvisoCookies\\AvisoDeCookies.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\AvisoCookies\\AvisoDeCookies.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\AvisoCookies\\AvisoDeCookies.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\AvisoCookies\\AvisoDeCookies.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T21:59:36.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PoliticaDePrivacidad.cshtml",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Pages\\PoliticaPrivacidad\\PoliticaDePrivacidad.cshtml",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Pages\\PoliticaPrivacidad\\PoliticaDePrivacidad.cshtml",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Pages\\PoliticaPrivacidad\\PoliticaDePrivacidad.cshtml",
+              "RelativeToolTip": "CrudRazorApp\\Pages\\PoliticaPrivacidad\\PoliticaDePrivacidad.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T21:47:33.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "CrudRazorApp\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "CrudRazorApp\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-27T21:17:52.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\MEOW\\CrudRazorApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CrudRazorApp\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\MEOW\\CrudRazorApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CrudRazorApp\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T05:36:28.426Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

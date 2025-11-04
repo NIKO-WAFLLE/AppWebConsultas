@@ -1,0 +1,383 @@
+﻿@page
+@model CrudRazorApp.Pages.IndexMedicos.MedicosModel
+@{
+}
+
+<!--++++++++++++++++++++++++++++++ Nuestros Medicos ++++++++++++++++++++++--!>
+
+    <main class="container my-4">
+
+                <div class="col-md-4">
+
+                <h1>Nuestros Medicos</h1>
+            </div>
+
+<div class="container my-4">
+    <div class="row g-4"> <!-- Contenedor para las tarjetas -->
+
+        <!-- Tarjeta 1 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://www.uag.mx/contenido/YMbqWccxI6/5-razones-para-estudiar-medicina_zg4.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Jane Doe</h4>
+                    <p class="card-text">Another example text.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal7">See Profile</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 1 -->
+        <div class="modal fade" id="profileModal7" tabindex="-1" aria-labelledby="profileModalLabel7" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel7">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Jane meow</h4>
+                        <p>Here goes the detailed information about Jane Doe.</p>
+                        <p>Email: janedoe@example.com</p>
+                        <p>Age: 30</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about Jane...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://medlineplus.gov/images/ClinicalTrials_share.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Dra. lares</h4>
+                    <p class="card-text">Some example text.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal8">See Profile</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2 -->
+        <div class="modal fade" id="profileModal8" tabindex="-1" aria-labelledby="profileModalLabel8" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel8">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>John Doe aaa</h4>
+                        <p>Here goes the detailed information about John Doe.</p>
+                        <p>Email: johndoe@example.com</p>
+                        <p>Age: 35</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about John...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://miro.medium.com/1*zCw9YQICYZzozYZsqeIiYA.png" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Doctor casas</h4>
+                    <p class="card-text">Example text for Alice.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal35">See Profile</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 3 -->
+        <div class="modal fade" id="profileModal35" tabindex="-1" aria-labelledby="profileModalLabel35" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel35">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Meow Alice Doe</h4>
+                        <p>Here goes the detailed information about Alice Doe.</p>
+                        <p>Email: alicedoe@example.com</p>
+                        <p>Age: 28</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about Alice...</p>
+                        <p>More details about Alice...</p>
+                        <p>More details about Alice...</p>
+
+                        <a>Horarios</a>
+                    </div>
+
+                    <div class="modal-footer">
+                                  <a>Horarios</a>
+
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- Termina la fila -->
+</div> <!-- Termina el contenedor -->
+
+<!--++++++++++++++++++++++++++++++ Nuestros Medicos ++++++++++++++++++++++--!>
+
+<div class="container my-4">
+    <div class="row g-4"> <!-- Contenedor para las tarjetas -->
+
+        <!-- Tarjeta 1 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://www.uag.mx/contenido/YMbqWccxI6/5-razones-para-estudiar-medicina_zg4.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Jane Doe</h4>
+                    <p class="card-text">Another example text.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal7">See Profile</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 1 -->
+        <div class="modal fade" id="profileModal7" tabindex="-1" aria-labelledby="profileModalLabel7" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel7">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Jane meow</h4>
+                        <p>Here goes the detailed information about Jane Doe.</p>
+                        <p>Email: janedoe@example.com</p>
+                        <p>Age: 30</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about Jane...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://medlineplus.gov/images/ClinicalTrials_share.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Dra. lares</h4>
+                    <p class="card-text">Some example text.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal8">See Profile</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2 -->
+        <div class="modal fade" id="profileModal8" tabindex="-1" aria-labelledby="profileModalLabel8" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel8">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>John Doe aaa</h4>
+                        <p>Here goes the detailed information about John Doe.</p>
+                        <p>Email: johndoe@example.com</p>
+                        <p>Age: 35</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about John...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://miro.medium.com/1*zCw9YQICYZzozYZsqeIiYA.png" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Doctor casas</h4>
+                    <p class="card-text">Example text for Alice.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal35">See Profile</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 3 -->
+        <div class="modal fade" id="profileModal35" tabindex="-1" aria-labelledby="profileModalLabel35" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel35">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Meow Alice Doe</h4>
+                        <p>Here goes the detailed information about Alice Doe.</p>
+                        <p>Email: alicedoe@example.com</p>
+                        <p>Age: 28</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about Alice...</p>
+                        <p>More details about Alice...</p>
+                        <p>More details about Alice...</p>
+
+                        <a>Horarios</a>
+                    </div>
+
+                    <div class="modal-footer">
+                                  <a>Horarios</a>
+
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- Termina la fila -->
+</div> <!-- Termina el contenedor -->
+
+<!--++++++++++++++++++++++++++++++ Nuestros Medicos ++++++++++++++++++++++--!>
+
+
+<div class="container my-4">
+    <div class="row g-4"> <!-- Contenedor para las tarjetas -->
+
+        <!-- Tarjeta 1 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://www.uag.mx/contenido/YMbqWccxI6/5-razones-para-estudiar-medicina_zg4.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Jane Doe</h4>
+                    <p class="card-text">Another example text.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal7">See Profile</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 1 -->
+        <div class="modal fade" id="profileModal7" tabindex="-1" aria-labelledby="profileModalLabel7" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel7">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Jane meow</h4>
+                        <p>Here goes the detailed information about Jane Doe.</p>
+                        <p>Email: janedoe@example.com</p>
+                        <p>Age: 30</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about Jane...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://medlineplus.gov/images/ClinicalTrials_share.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Dra. lares</h4>
+                    <p class="card-text">Some example text.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal8">See Profile</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2 -->
+        <div class="modal fade" id="profileModal8" tabindex="-1" aria-labelledby="profileModalLabel8" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel8">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>John Doe aaa</h4>
+                        <p>Here goes the detailed information about John Doe.</p>
+                        <p>Email: johndoe@example.com</p>
+                        <p>Age: 35</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about John...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://miro.medium.com/1*zCw9YQICYZzozYZsqeIiYA.png" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Doctor casas</h4>
+                    <p class="card-text">Example text for Alice.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal35">See Profile</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 3 -->
+        <div class="modal fade" id="profileModal35" tabindex="-1" aria-labelledby="profileModalLabel35" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel35">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Meow Alice Doe</h4>
+                        <p>Here goes the detailed information about Alice Doe.</p>
+                        <p>Email: alicedoe@example.com</p>
+                        <p>Age: 28</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about Alice...</p>
+                        <p>More details about Alice...</p>
+                        <p>More details about Alice...</p>
+
+                        <a>Horarios</a>
+                    </div>
+
+                    <div class="modal-footer">
+                                  <a>Horarios</a>
+
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- Termina la fila -->
+</div> <!-- Termina el contenedor -->
+
+</main>

@@ -1,0 +1,362 @@
+﻿@page
+@model CrudRazorApp.Pages.IndexConsultorios.ConsultoriosModel
+@{
+}
+    <main class="container my-4">
+
+
+<!--++++++++++++++++++++++++++++++ Nuestros Consultorios ++++++++++++++++++++++--!>
+
+
+                <div class="col-md-6">
+                <h1>      Nuestros Consultorios</h1>
+              </div>
+
+<div class="container my-4">
+    <div class="row g-4"> <!-- Contenedor para las tarjetas -->
+
+        <!-- Tarjeta 1 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://www.coatzacoalcos.gob.mx/wp-content/uploads/2021/03/Clinica-1.jpeg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Laboratorio Clinico Ecatepec</h4>
+                    <p class="card-text">Clinica de especialidad Ecatepec.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal1">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 1 -->
+        <div class="modal fade" id="profileModal1" tabindex="-1" aria-labelledby="profileModalLabel1" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel1">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Laboratorio Clinico Ecatepec</h4>
+                        <p>Tiene una gran variedad de estudios.</p>
+                        <p>Email: SaludDigna@gmail.com</p>
+                        <p>Estado de Mexico, Ecatepec </p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://iphonegr.elnorte.com/libre/online07/imagetransformer2/ImageTransformer.aspx?img=https://img.gruporeforma.com/imagenes/960x640/5/550/4549366.jpg&imagencompleta=1" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Laboratorio Clinico Cuatitlan Izcali</h4>
+                    <p class="card-text">Some example text.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal2">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2 -->
+        <div class="modal fade" id="profileModal2" tabindex="-1" aria-labelledby="profileModalLabel2" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel2">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Laboratorio Clinico Cuatitlan Izcali</h4>
+                        <p>Cuatitlan Izcali</p>
+                        <p>Email: johndoe@example.com</p>
+                        <p>Age: 35</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about John...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://gobmx.org/wp-content/uploads/Salud-Digna.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Laboratorio Clinico Coyoacan</h4>
+                    <p class="card-text">Example text for Alice.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal3">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 3 -->
+        <div class="modal fade" id="profileModal3" tabindex="-1" aria-labelledby="profileModalLabel3" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel3">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Alice Doe</h4>
+                        <p>Here goes the detailed information about Alice Doe.</p>
+                        <p>Email: alicedoe@example.com</p>
+                        <p>Age: 28</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about Alice...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- Termina la fila -->
+</div> <!-- Termina el contenedor -->
+
+
+
+<!--++++++++++++++++++++++++++++++ Nuestros Consultorios ++++++++++++++++++++++--!>
+
+
+<div class="container my-4">
+    <div class="row g-4"> <!-- Contenedor para las tarjetas -->
+
+        <!-- Tarjeta 1 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://www.coatzacoalcos.gob.mx/wp-content/uploads/2021/03/Clinica-1.jpeg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Laboratorio Clinico Ecatepec</h4>
+                    <p class="card-text">Clinica de especialidad Ecatepec.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal1">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 1 -->
+        <div class="modal fade" id="profileModal1" tabindex="-1" aria-labelledby="profileModalLabel1" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel1">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Laboratorio Clinico Ecatepec</h4>
+                        <p>Tiene una gran variedad de estudios.</p>
+                        <p>Email: SaludDigna@gmail.com</p>
+                        <p>Estado de Mexico, Ecatepec </p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://iphonegr.elnorte.com/libre/online07/imagetransformer2/ImageTransformer.aspx?img=https://img.gruporeforma.com/imagenes/960x640/5/550/4549366.jpg&imagencompleta=1" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Laboratorio Clinico Cuatitlan Izcali</h4>
+                    <p class="card-text">Some example text.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal2">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2 -->
+        <div class="modal fade" id="profileModal2" tabindex="-1" aria-labelledby="profileModalLabel2" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel2">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Laboratorio Clinico Cuatitlan Izcali</h4>
+                        <p>Cuatitlan Izcali</p>
+                        <p>Email: johndoe@example.com</p>
+                        <p>Age: 35</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about John...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://gobmx.org/wp-content/uploads/Salud-Digna.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Laboratorio Clinico Coyoacan</h4>
+                    <p class="card-text">Example text for Alice.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal3">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 3 -->
+        <div class="modal fade" id="profileModal3" tabindex="-1" aria-labelledby="profileModalLabel3" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel3">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Alice Doe</h4>
+                        <p>Here goes the detailed information about Alice Doe.</p>
+                        <p>Email: alicedoe@example.com</p>
+                        <p>Age: 28</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about Alice...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- Termina la fila -->
+</div> <!-- Termina el contenedor -->
+
+
+
+<!--++++++++++++++++++++++++++++++ Nuestros Consultorios ++++++++++++++++++++++--!>
+
+
+<div class="container my-4">
+    <div class="row g-4"> <!-- Contenedor para las tarjetas -->
+
+        <!-- Tarjeta 1 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://www.coatzacoalcos.gob.mx/wp-content/uploads/2021/03/Clinica-1.jpeg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Laboratorio Clinico Ecatepec</h4>
+                    <p class="card-text">Clinica de especialidad Ecatepec.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal1">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 1 -->
+        <div class="modal fade" id="profileModal1" tabindex="-1" aria-labelledby="profileModalLabel1" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel1">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Laboratorio Clinico Ecatepec</h4>
+                        <p>Tiene una gran variedad de estudios.</p>
+                        <p>Email: SaludDigna@gmail.com</p>
+                        <p>Estado de Mexico, Ecatepec </p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://iphonegr.elnorte.com/libre/online07/imagetransformer2/ImageTransformer.aspx?img=https://img.gruporeforma.com/imagenes/960x640/5/550/4549366.jpg&imagencompleta=1" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Laboratorio Clinico Cuatitlan Izcali</h4>
+                    <p class="card-text">Some example text.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal2">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2 -->
+        <div class="modal fade" id="profileModal2" tabindex="-1" aria-labelledby="profileModalLabel2" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel2">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Laboratorio Clinico Cuatitlan Izcali</h4>
+                        <p>Cuatitlan Izcali</p>
+                        <p>Email: johndoe@example.com</p>
+                        <p>Age: 35</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about John...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img class="card-img-top" src="https://gobmx.org/wp-content/uploads/Salud-Digna.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Laboratorio Clinico Coyoacan</h4>
+                    <p class="card-text">Example text for Alice.</p>
+                    <!-- Botón que abrirá el modal -->
+                    <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#profileModal3">Ver</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 3 -->
+        <div class="modal fade" id="profileModal3" tabindex="-1" aria-labelledby="profileModalLabel3" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="profileModalLabel3">Profile Information</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h4>Alice Doe</h4>
+                        <p>Here goes the detailed information about Alice Doe.</p>
+                        <p>Email: alicedoe@example.com</p>
+                        <p>Age: 28</p>
+                        <p>Location: Mexico City</p>
+                        <p>More details about Alice...</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- Termina la fila -->
+</div> <!-- Termina el contenedor -->
+
+
+  </main>
