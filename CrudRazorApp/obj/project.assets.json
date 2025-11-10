@@ -7758,11 +7758,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\MEOW\\CrudRazorApp\\CrudRazorApp.csproj",
+      "projectUniqueName": "C:\\Users\\furrinator\\Documents\\AppWebProgreConsultas\\CrudRazorApp\\CrudRazorApp.csproj",
       "projectName": "CrudRazorApp",
-      "projectPath": "C:\\MEOW\\CrudRazorApp\\CrudRazorApp.csproj",
+      "projectPath": "C:\\Users\\furrinator\\Documents\\AppWebProgreConsultas\\CrudRazorApp\\CrudRazorApp.csproj",
       "packagesPath": "C:\\Users\\furrinator\\.nuget\\packages\\",
-      "outputPath": "C:\\MEOW\\CrudRazorApp\\obj\\",
+      "outputPath": "C:\\Users\\furrinator\\Documents\\AppWebProgreConsultas\\CrudRazorApp\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

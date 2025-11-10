@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CrudRazorApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6bc847238382a7933cd8061f533d1f36e16dc36d")]
 [assembly: System.Reflection.AssemblyProductAttribute("CrudRazorApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CrudRazorApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
